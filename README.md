@@ -99,8 +99,6 @@ At galactic scales:
 ### Black Hole Scale
 * Based on the previous idea, I suggest that probability changes continuously from the event horizon to the singularity, decreasing from 1 to 0. In this view, a black hole represents a region where the number of possible states becomes extremely limited as one approaches the singularity. **This is a central part of the hypothesis and may be important for further theoretical development and future investigation**.
 * In this view, probability itself may break down or lose its usual meaning in extreme conditions. Instead of a system being simply “1” (certain) or “0” (impossible), we observe intermediate probabilistic values such as 0.3, meaning the outcome is neither fully present nor fully absent. This suggests that in some regions, like inside a black hole, **the classical logic of definite existence may no longer apply in a simple binary way, and reality is better described through partial probabilities rather than clear yes-or-no outcomes**.
-  
-According to this hypothesis, the apparent stability of large structures may be a consequence of reduced probabilistic freedom.
 
 
 ## Time as Probability
