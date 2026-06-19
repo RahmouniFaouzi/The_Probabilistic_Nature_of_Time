@@ -5,6 +5,8 @@
 
 ## Overview
 
+<h4 align="center"><i>"This world, with all its components, begins as a vast magnitude of probabilities, continuously reducing until it ends at absolute zero probability"</i></h4>
+
 This repository presents a conceptual hypothesis proposing that **time is not a fundamental dimension of reality but rather an emergent consequence of probability**.
 
 According to this hypothesis, reality is fundamentally a vast space of possibilities. What we perceive as "reality" is merely the possibility that becomes visible through observation.
